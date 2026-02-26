@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-hologram",
+      "description": "Diverse students collaborating around a glowing holographic neural network",
+      "imageUrl": "https://images.unsplash.com/photo-1677756041243-08ac39882525?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxob2xvZ3JhbSUyMGFydGlmaWNpYWwlMjBpbnRlbGxpZ2VuY2V8ZW58MHx8fHwxNzcyMDgyMzY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hologram artificial intelligence"
+    },
+    {
+      "id": "about-robot-arm",
+      "description": "Futuristic robot arm interacting with a glowing AI brain",
+      "imageUrl": "https://images.unsplash.com/photo-1742767069929-0c663150b164?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyb2JvdGljJTIwYXJtJTIwbmV1cmFsJTIwbmV0d29ya3xlbnwwfHx8fDE3NzIwODIzNjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "robotic arm neural network"
+    },
+    {
+      "id": "event-intro-ml",
+      "description": "Intro to Machine Learning event card background",
+      "imageUrl": "https://images.unsplash.com/photo-1526378722484-bd91ca387e72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYWNoaW5lJTIwbGVhcm5pbmclMjBjb2RlfGVufDB8fHx8MTc3MjA4MjM2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "machine learning code"
+    },
+    {
+      "id": "event-neural-networks",
+      "description": "Neural Networks workshop background",
+      "imageUrl": "https://images.unsplash.com/photo-1738082956220-a1f20a8632ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bmV1cmFsJTIwbmV0d29yayUyMHZpc3VhbGl6YXRpb258ZW58MHx8fHwxNzcyMDgyMzY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neural network visualization"
+    },
+    {
+      "id": "event-hackathon",
+      "description": "ML Hackathon event card background",
+      "imageUrl": "https://images.unsplash.com/photo-1649451844931-57e22fc82de3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxoYWNrYXRob24lMjBwcm9ncmFtbWluZ3xlbnwwfHx8fDE3NzIwODIzNjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hackathon programming"
+    }
+  ]
 }
